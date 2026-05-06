@@ -13,7 +13,7 @@ This project converts decimal numbers into Thai text format with Baht currency s
 * Internet connection (for downloading dependencies)
 
 Library used:
-* github.com/shopspring/decimal (for precise decimal calculation)
+* github.com/shopspring/decimal v1.3.1 (for precise decimal calculation)
 
 ---
 
@@ -56,7 +56,7 @@ Output: สามหมื่นสามพันสามร้อยสาม
 Input: 0
 Output: ศูนย์บาทถ้วน
 
-Input: 0.50
+Input: 0.5
 Output: ศูนย์บาทห้าสิบสตางค์
 ```
 
